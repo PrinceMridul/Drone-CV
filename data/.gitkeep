@@ -1,0 +1,3 @@
+# data directory — optional real training data
+# Place recorded gesture landmark arrays here as .npy files
+# See README.md for instructions on recording real data

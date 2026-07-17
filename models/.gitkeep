@@ -1,0 +1,3 @@
+# models directory — populated by train.py
+# gesture_model.keras  — trained Keras model
+# labels.json          — {index: gesture_label} mapping
